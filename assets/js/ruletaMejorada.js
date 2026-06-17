@@ -57,6 +57,20 @@ function renderizarResultado(idElement, texto) {
 const getRandomButton = document.querySelector("#getRandom")
 
 getRandomButton.addEventListener("click", () => {
-    const resultado = aleatorioDesdeArreglo(participantes)  
+    const seleccionado = aleatorioDesdeArreglo(participantes)  
     renderizarResultado("resultado", resultado)
+
+    if (participantes.length === 0) {
+        renderizarResultado("resultado", "Se acabo la ronda")
+        alert("Ya no hay más u.u")
+        window.location.reload()
+    }  else {
+        const seleccionado = aleatorioDesdeArreglo(participantes)
+        const index= participantes.indexOf(seleccionado)
+
+        participantes.splice(index, 1)
+
+        renderizarResultado("resultado", seleccionado)
+    }
 })
+

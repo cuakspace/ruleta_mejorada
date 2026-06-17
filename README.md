@@ -1,3 +1,7 @@
+mi enlace github es 
+https://github.com/cuakspace/ruleta_mejorada
+
+
 # Desafío: Ruleta Sin Repetir
 
 ## El Objetivo
